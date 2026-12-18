@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.middayTitle">Midday Crisis — Pato</title>
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pato — Narrative &amp; Level Designer">
+  <meta property="og:description" content="Portafolio de Patricio Jiménez Alarcón: Narrative &amp; Level Design, terror y diseño sonoro 3D.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="nav.skip">Ir al contenido principal</a>
+  <canvas class="page-dither-bg" id="page-dither-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">Pato</a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="site-nav__links">
+          <li><a class="site-nav__link" href="../index.html#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+          <li><a class="site-nav__link" href="../index.html#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+          <li><a class="site-nav__link" href="../index.html#contacto" data-i18n="nav.contact">Contacto</a></li>
+        </ul>
+
+        <button class="lang-switch" type="button" data-lang-toggle aria-label="Switch language to English">
+          <span class="lang-switch__opt is-active" data-lang-opt="es">ES</span>
+          <span class="lang-switch__sep" aria-hidden="true">/</span>
+          <span class="lang-switch__opt" data-lang-opt="en">EN</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <a class="case-back" href="../index.html#proyectos" data-i18n="nav.backHome">Volver a proyectos</a>
+
+        <h1 class="case-title" data-i18n="midday.title">Midday Crisis</h1>
+        <p class="case-subtitle" data-i18n="midday.pageSubtitle">
+          Aventura 2D desarrollada en GameMaker durante mi primer año de carrera junto a dos compañeros. Encarnamos a un cazatesoros recorriendo distintos momentos de la historia de la humanidad.
+        </p>
+
+        <dl class="meta-list case-meta">
+          <div class="meta-list__item">
+            <dt data-i18n="meta.role">Rol</dt>
+            <dd data-i18n="midday.cardRole">Narrative Design y Level Design</dd>
+          </div>
+          <div class="meta-list__item">
+            <dt data-i18n="meta.engine">Motor</dt>
+            <dd>GameMaker</dd>
+          </div>
+          <div class="meta-list__item">
+            <dt data-i18n="meta.context">Contexto</dt>
+            <dd data-i18n="midday.metaContextVal">1.er año de carrera</dd>
+          </div>
+          <div class="meta-list__item">
+            <dt data-i18n="meta.team">Equipo</dt>
+            <dd data-i18n="midday.cardTeam">3 personas</dd>
+          </div>
+        </dl>
+
+        <div class="case-media-stage">
+          <div class="dither-frame is-clean" id="midday-hero-frame">
+            <img
+              class="dither-frame__media"
+              src="../assets/media/midday-gif-1.webp"
+              alt="Midday Crisis — aventura 2D a través de épocas"
+            >
+            <span class="dither-frame__matrix" aria-hidden="true"></span>
+            <span class="dither-frame__glow" aria-hidden="true"></span>
+          </div>
+          <div class="case-media-bar">
+            <span data-i18n="case.cleanNote">Capturas mostradas en color original para evaluar lectura visual y ambientación.</span>
+            <button class="filter-toggle" type="button" data-toggle-dither="midday-hero-frame" aria-pressed="false" data-i18n="case.toggleDither">
+              Previsualizar filtro 1-bit
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container case-two-col">
+        <h2 class="case-section__title" data-i18n="midday.premiseTitle">Premisa y enfoque inicial</h2>
+        <p class="prose" data-i18n="midday.premiseP1">
+          En Midday Crisis el jugador acompaña a un cazatesoros a través de diferentes épocas históricas en busca de reliquias. Al ser uno de nuestros primeros proyectos en la carrera de Desarrollo de Videojuegos, representó el primer acercamiento práctico a llevar una idea desde el concepto hasta niveles jugables en GameMaker.
+        </p>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container case-two-col">
+        <h2 class="case-section__title" data-i18n="midday.roleTitle">Escritura narrativa y confección de niveles</h2>
+        <div>
+          <ul class="case-list">
+            <li data-i18n-html="midday.role1">
+              <strong>Construcción de la historia:</strong> Redacté la línea argumental y el contexto de cada salto temporal para dar un propósito claro a la búsqueda de cada tesoro.
+            </li>
+            <li data-i18n-html="midday.role2">
+              <strong>Diseño de niveles por época:</strong> Estructuré los recorridos, obstáculos y objetivos de las fases adaptando el tono visual y las situaciones de juego a cada periodo histórico.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <h2 class="case-section__title" style="margin-bottom: 1.5rem;" data-i18n="midday.diagramTitle">Hilo conductor entre épocas</h2>
+
+        <figure class="diagram-card">
+          <svg class="diagram-card__svg" viewBox="0 0 920 220" role="img" aria-label="Hilo conductor narrativo entre épocas">
+            <rect width="920" height="220" fill="#060606"/>
+            <!-- Connecting thread -->
+            <line x1="155" y1="108" x2="765" y2="108" stroke="#f2f1ec" stroke-width="2"/>
+            <!-- Era boxes -->
+            <rect x="80" y="72" width="170" height="72" fill="#0a0a0a" stroke="#a1a09a" stroke-width="1.5"/>
+            <rect x="375" y="72" width="170" height="72" fill="#0a0a0a" stroke="#a1a09a" stroke-width="1.5"/>
+            <rect x="670" y="72" width="170" height="72" fill="#0a0a0a" stroke="#f2f1ec" stroke-width="1.5"/>
+            <text x="165" y="113" text-anchor="middle" fill="#f2f1ec" font-family="Instrument Sans, sans-serif" font-size="14" data-i18n="midday.diagEra1">Época 1</text>
+            <text x="460" y="113" text-anchor="middle" fill="#f2f1ec" font-family="Instrument Sans, sans-serif" font-size="14" data-i18n="midday.diagEra2">Época 2</text>
+            <text x="755" y="113" text-anchor="middle" fill="#f2f1ec" font-family="Instrument Sans, sans-serif" font-size="14" data-i18n="midday.diagEra3">Época 3</text>
+            <text x="460" y="182" text-anchor="middle" fill="#a1a09a" font-family="Instrument Sans, sans-serif" font-size="13" data-i18n="midday.diagThread">Hilo conductor: motivación del personaje + continuidad de diseño</text>
+          </svg>
+          <figcaption class="diagram-card__caption" data-i18n="midday.diagramCaption">
+            Aprendizaje clave de estructura: conectar cada escenario histórico bajo una misma regla narrativa y mecánica evita que el juego se perciba fragmentado.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container case-two-col">
+        <h2 class="case-section__title" data-i18n="midday.learningTitle">Qué aprendí</h2>
+        <blockquote class="learning-quote">
+          <p class="learning-quote__text" data-i18n="midday.learningQuote">
+            Aprendí la importancia de mantener un hilo conductor sólido entre fases y niveles: al saltar entre distintos escenarios históricos, el reto real es que se sientan parte de una misma obra y no como juegos distintos pegados entre sí.
+          </p>
+          <p class="learning-quote__note" data-i18n="midday.learningNote">
+            Esa lección temprana influyó directamente en mis proyectos posteriores: tanto en Harvest Survivor como especialmente en Evidencia 0 trabajé desde el principio para que la mecánica, el espacio y la narrativa respondieran a una sola identidad continua.
+          </p>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <h2 class="case-section__title" style="margin-bottom: 1.75rem;" data-i18n="midday.galleryTitle">Capturas y registro de desarrollo</h2>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item--wide">
+            <div class="dither-frame is-clean">
+              <img class="dither-frame__media" loading="lazy" src="../assets/media/midday-hub.webp" alt="Midday Crisis — sala nexo con tres puertas">
+            </div>
+            <figcaption class="gallery-item__caption" data-i18n="midday.hubCaption">
+              Sala nexo con acceso a las tres épocas del recorrido.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <div class="dither-frame is-clean">
+              <img class="dither-frame__media" loading="lazy" src="../assets/media/midday-gif-2.webp" alt="Midday Crisis — gameplay en movimiento">
+            </div>
+            <figcaption class="gallery-item__caption" data-i18n="midday.shot1Caption">
+              Gameplay en movimiento recorriendo las mecánicas de la aventura 2D.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <div class="dither-frame is-clean">
+              <img class="dither-frame__media" loading="lazy" src="../assets/media/midday-level-1.webp" alt="Midday Crisis — diseño de pasillos y bifurcaciones">
+            </div>
+            <figcaption class="gallery-item__caption" data-i18n="midday.shot2Caption">
+              Fase de mazmorra: diseño de pasillos y bifurcaciones de recorrido.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <div class="dither-frame is-clean">
+              <img class="dither-frame__media" loading="lazy" src="../assets/media/midday-level-2.webp" alt="Midday Crisis — sala simétrica con celdas laterales">
+            </div>
+            <figcaption class="gallery-item__caption" data-i18n="midday.shot3Caption">
+              Sala simétrica con celdas laterales y control del ritmo de avance.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <div class="dither-frame is-clean">
+              <img class="dither-frame__media" loading="lazy" src="../assets/media/midday-level-3.webp" alt="Midday Crisis — cámara con trampas y objetivo">
+            </div>
+            <figcaption class="gallery-item__caption" data-i18n="midday.shot4Caption">
+              Cámara con trampas y objetivo de reliquia al fondo del nivel.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-next">
+      <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+        <div>
+          <p style="font-size:0.8125rem; color:var(--ink-muted);" data-i18n="midday.nextLabel">Volver al proyecto destacado</p>
+          <a class="case-section__title text-link" href="evidencia-0.html" data-i18n="midday.nextTitle">Evidencia 0</a>
+        </div>
+        <a class="text-link" href="../index.html#proyectos" data-i18n="nav.backHome">Volver a proyectos</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="margin-top:0; border-top:0; padding-top:0;">
+      <span>Pato</span>
+      <span data-i18n="footer.note">© 2026 Patricio Jiménez Alarcón</span>
+    </div>
+  </footer>
+
+  <script src="../js/i18n.js"></script>
+  <script src="../js/dither-waves.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

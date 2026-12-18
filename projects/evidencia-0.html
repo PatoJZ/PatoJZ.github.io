@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.evidenciaTitle">Evidencia 0 — Pato</title>
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pato — Narrative &amp; Level Designer">
+  <meta property="og:description" content="Portafolio de Patricio Jiménez Alarcón: Narrative &amp; Level Design, terror y diseño sonoro 3D.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="nav.skip">Ir al contenido principal</a>
+  <canvas class="page-dither-bg" id="page-dither-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">Pato</a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="site-nav__links">
+          <li><a class="site-nav__link" href="../index.html#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+          <li><a class="site-nav__link" href="../index.html#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+          <li><a class="site-nav__link" href="../index.html#contacto" data-i18n="nav.contact">Contacto</a></li>
+        </ul>
+
+        <button class="lang-switch" type="button" data-lang-toggle aria-label="Switch language to English">
+          <span class="lang-switch__opt is-active" data-lang-opt="es">ES</span>
+          <span class="lang-switch__sep" aria-hidden="true">/</span>
+          <span class="lang-switch__opt" data-lang-opt="en">EN</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <a class="case-back" href="../index.html#proyectos" data-i18n="nav.backHome">Volver a proyectos</a>
+
+        <h1 class="case-title" data-i18n="evidencia.title">Evidencia 0</h1>
+        <p class="case-subtitle" data-i18n="evidencia.pageSubtitle">
+          Experiencia de terror en primera persona desarrollada como caso práctico de tesis sobre diseño sonoro 3D, centrada en el recorrido espacial, la administración del miedo y el cambio progresivo de atmósfera.
+        </p>
+
+        <dl class="meta-list case-meta">
+          <div class="meta-list__item">
+            <dt data-i18n="meta.role">Rol</dt>
+            <dd data-i18n="evidencia.cardRole">Diseño de niveles, pacing y ambientación</dd>
+          </div>
+          <div class="meta-list__item">
+            <dt data-i18n="meta.engine">Motor</dt>
+            <dd>Unity</dd>
+          </div>
+          <div class="meta-list__item">
+            <dt data-i18n="meta.year">Año</dt>
+            <dd>2026</dd>
+          </div>
+          <div class="meta-list__item">
+            <dt data-i18n="meta.team">Equipo</dt>
+            <dd data-i18n="evidencia.cardTeam">Solo dev</dd>
+          </div>
+          <div class="meta-list__item">
+            <dt data-i18n="meta.context">Contexto</dt>
+            <dd data-i18n="evidencia.metaContextVal">Tesis de grado (sonido 3D)</dd>
+          </div>
+        </dl>
+
+        <div class="case-actions">
+          <a class="btn btn--primary" href="https://sdk1.itch.io/evidencia0" target="_blank" rel="noopener noreferrer" data-site-link="evidenciaItch" data-i18n="evidencia.ctaPlay">Jugar en itch.io</a>
+        </div>
+
+        <div class="case-media-stage">
+          <div class="dither-frame is-clean" id="evidencia-hero-frame">
+            <img
+              class="dither-frame__media"
+              src="../assets/media/evidencia-gif-3.webp"
+              alt="Evidencia 0 — recorrido en primera persona dentro de la casa"
+            >
+            <span class="dither-frame__matrix" aria-hidden="true"></span>
+            <span class="dither-frame__glow" aria-hidden="true"></span>
+          </div>
+          <div class="case-media-bar">
+            <span data-i18n="case.cleanNote">Capturas mostradas en color original para evaluar lectura visual y ambientación.</span>
+            <button class="filter-toggle" type="button" data-toggle-dither="evidencia-hero-frame" aria-pressed="false" data-i18n="case.toggleDither">
+              Previsualizar filtro 1-bit
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container case-two-col">
+        <h2 class="case-section__title" data-i18n="evidencia.premiseTitle">Premisa y vínculo con la tesis</h2>
+        <div>
+          <p class="prose" data-i18n="evidencia.premiseP1">
+            En Evidencia 0 asumes el rol de un investigador en primera persona que recorre una casa en busca de distintos casetes. Cada cinta encontrada no solo aporta fragmentos de lo ocurrido, sino que transforma de manera tangible la ambientación sonora y espacial de la vivienda.
+          </p>
+          <p class="prose" data-i18n="evidencia.premiseP2">
+            El juego nació como complemento experimental de mi investigación de título sobre el impacto del diseño sonoro 3D en videojuegos: comprobar cómo la direccionalidad del audio, la reverberación y el silencio guían la atención del jugador y construyen tensión antes de mostrar amenaza visual alguna.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container case-two-col">
+        <h2 class="case-section__title" data-i18n="evidencia.levelTitle">Recorrido y pacing de los sustos</h2>
+        <div>
+          <ul class="case-list">
+            <li data-i18n-html="evidencia.level1">
+              <strong>Circulación guiada por sonido y luz:</strong> Los pasillos y habitaciones se diseñaron con líneas de visión cortas y puntos de referencia audibles para invitar a explorar zonas oscuras sin depender de marcadores en pantalla.
+            </li>
+            <li data-i18n-html="evidencia.level2">
+              <strong>Casetes como detonantes de estado:</strong> Cada casete divide la experiencia en un ciclo claro de exploración tranquila, reproducción del hallazgo, alteración de la casa y nuevo umbral de tensión.
+            </li>
+            <li data-i18n-html="evidencia.level3">
+              <strong>Curva de respiro y sobresalto:</strong> Alternar momentos de vulnerabilidad acústica con pausas de lectura evita la fatiga sensorial y hace que los eventos clave golpeen con mayor fuerza.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <h2 class="case-section__title" style="margin-bottom: 1.5rem;" data-i18n="evidencia.diagramTitle">Esquema de recorrido y progresión por casetes</h2>
+
+        <figure class="diagram-card">
+          <svg class="diagram-card__svg" viewBox="0 0 920 260" role="img" aria-label="Esquema de progresión espacial y tensión">
+            <rect width="920" height="260" fill="#060606"/>
+            <!-- Baseline grid -->
+            <line x1="60" y1="205" x2="860" y2="205" stroke="#363532" stroke-width="1"/>
+            <line x1="60" y1="55" x2="60" y2="205" stroke="#363532" stroke-width="1"/>
+            <!-- Tension curve -->
+            <path d="M80 185 C150 180, 195 155, 250 135 C305 115, 340 160, 410 140 C480 120, 520 75, 590 95 C660 115, 710 62, 825 48"
+                  fill="none" stroke="#f2f1ec" stroke-width="2.5"/>
+            <!-- Nodes -->
+            <circle cx="110" cy="180" r="6" fill="#000" stroke="#f2f1ec" stroke-width="2"/>
+            <circle cx="280" cy="126" r="7" fill="#f2f1ec"/>
+            <circle cx="485" cy="112" r="7" fill="#f2f1ec"/>
+            <circle cx="715" cy="70" r="8" fill="#f2f1ec"/>
+            <!-- Labels -->
+            <text x="80" y="232" fill="#a1a09a" font-family="Instrument Sans, sans-serif" font-size="13" data-i18n="evidencia.diagNode1">Entrada / Calma</text>
+            <text x="235" y="232" fill="#f2f1ec" font-family="Instrument Sans, sans-serif" font-size="13" data-i18n="evidencia.diagNode2">Casete 1: Cambio sonoro</text>
+            <text x="440" y="232" fill="#f2f1ec" font-family="Instrument Sans, sans-serif" font-size="13" data-i18n="evidencia.diagNode3">Casete 2: Casa alterada</text>
+            <text x="665" y="232" fill="#f2f1ec" font-family="Instrument Sans, sans-serif" font-size="13" data-i18n="evidencia.diagNode4">Casete N: Clímax</text>
+            <text x="72" y="42" fill="#a1a09a" font-family="Instrument Sans, sans-serif" font-size="12" data-i18n="evidencia.diagAxisY">Tensión / Densidad acústica 3D</text>
+          </svg>
+          <figcaption class="diagram-card__caption" data-i18n="evidencia.diagramCaption">
+            Diagrama conceptual del ciclo central: el descubrimiento de cada casete reconfigura el estado ambiental de la casa y eleva la presión perceptiva.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container case-two-col">
+        <h2 class="case-section__title" data-i18n="evidencia.atmoTitle">Ambientación y narrativa ambiental</h2>
+        <p class="prose" data-i18n="evidencia.atmoP1">
+          Como proyecto desarrollado en solitario en Unity (2026), prioricé la coherencia atmosférica sobre el exceso de contenido: iluminación contenida, objetos cotidianos dispuestos como pistas de uso y pistas de audio que recontextualizan habitaciones ya visitadas.
+        </p>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <h2 class="case-section__title" style="margin-bottom: 1.75rem;" data-i18n="evidencia.galleryTitle">Capturas y registro visual</h2>
+
+        <div class="gallery-grid">
+          <figure>
+            <div class="dither-frame is-clean">
+              <img class="dither-frame__media" loading="lazy" src="../assets/media/evidencia-img-1.webp" alt="Evidencia 0 — pasillo oscuro iluminado">
+            </div>
+            <figcaption class="gallery-item__caption" data-i18n="evidencia.shot1Caption">
+              Pasillo oscuro y luz focalizada guiando el recorrido sin marcadores en pantalla.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <div class="dither-frame is-clean">
+              <img class="dither-frame__media" loading="lazy" src="../assets/media/evidencia-img-2.webp" alt="Evidencia 0 — sala principal y ambientación">
+            </div>
+            <figcaption class="gallery-item__caption" data-i18n="evidencia.shot2Caption">
+              Sala principal y lectura espacial bajo iluminación mínima y ambiente denso.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <div class="dither-frame is-clean">
+              <img class="dither-frame__media" loading="lazy" src="../assets/media/evidencia-gif-1.webp" alt="Evidencia 0 — secuencia de recorrido en primera persona">
+            </div>
+            <figcaption class="gallery-item__caption" data-i18n="evidencia.shot3Caption">
+              Secuencia de recorrido e inmersión en primera persona.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <div class="dither-frame is-clean">
+              <img class="dither-frame__media" loading="lazy" src="../assets/media/evidencia-gif-2.webp" alt="Evidencia 0 — exploración de habitaciones">
+            </div>
+            <figcaption class="gallery-item__caption" data-i18n="evidencia.shot4Caption">
+              Exploración de habitaciones y administración de la tensión.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-next">
+      <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+        <div>
+          <p style="font-size:0.8125rem; color:var(--ink-muted);" data-i18n="evidencia.nextLabel">Siguiente proyecto</p>
+          <a class="case-section__title text-link" href="harvest-survivor.html" data-i18n="evidencia.nextTitle">Harvest Survivor</a>
+        </div>
+        <a class="text-link" href="../index.html#proyectos" data-i18n="nav.backHome">Volver a proyectos</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="margin-top:0; border-top:0; padding-top:0;">
+      <span>Pato</span>
+      <span data-i18n="footer.note">© 2026 Patricio Jiménez Alarcón</span>
+    </div>
+  </footer>
+
+  <script src="../js/i18n.js"></script>
+  <script src="../js/dither-waves.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

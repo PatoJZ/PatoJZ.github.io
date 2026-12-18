@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.harvestTitle">Harvest Survivor — Pato</title>
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pato — Narrative &amp; Level Designer">
+  <meta property="og:description" content="Portafolio de Patricio Jiménez Alarcón: Narrative &amp; Level Design, terror y diseño sonoro 3D.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="nav.skip">Ir al contenido principal</a>
+  <canvas class="page-dither-bg" id="page-dither-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">Pato</a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="site-nav__links">
+          <li><a class="site-nav__link" href="../index.html#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+          <li><a class="site-nav__link" href="../index.html#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+          <li><a class="site-nav__link" href="../index.html#contacto" data-i18n="nav.contact">Contacto</a></li>
+        </ul>
+
+        <button class="lang-switch" type="button" data-lang-toggle aria-label="Switch language to English">
+          <span class="lang-switch__opt is-active" data-lang-opt="es">ES</span>
+          <span class="lang-switch__sep" aria-hidden="true">/</span>
+          <span class="lang-switch__opt" data-lang-opt="en">EN</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <a class="case-back" href="../index.html#proyectos" data-i18n="nav.backHome">Volver a proyectos</a>
+
+        <h1 class="case-title" data-i18n="harvest.title">Harvest Survivor</h1>
+        <p class="case-subtitle" data-i18n="harvest.pageSubtitle">
+          Supervivencia 2D en pixel art basada en oleadas, creada en equipo de tres personas en Unity. Mi aporte estuvo centrado en el diseño del espacio de juego y en la identidad sonora.
+        </p>
+
+        <dl class="meta-list case-meta">
+          <div class="meta-list__item">
+            <dt data-i18n="meta.role">Rol</dt>
+            <dd data-i18n="harvest.cardRole">Level Design y Diseño Sonoro</dd>
+          </div>
+          <div class="meta-list__item">
+            <dt data-i18n="meta.engine">Motor</dt>
+            <dd>Unity</dd>
+          </div>
+          <div class="meta-list__item">
+            <dt data-i18n="meta.year">Año</dt>
+            <dd>2024</dd>
+          </div>
+          <div class="meta-list__item">
+            <dt data-i18n="meta.team">Equipo</dt>
+            <dd data-i18n="harvest.cardTeam">3 personas</dd>
+          </div>
+          <div class="meta-list__item">
+            <dt data-i18n="meta.genre">Género</dt>
+            <dd data-i18n="harvest.metaGenreVal">Aventura / Survivor por oleadas (2D Pixel Art)</dd>
+          </div>
+        </dl>
+
+        <div class="case-media-stage">
+          <div class="dither-frame is-clean" id="harvest-hero-frame">
+            <img
+              class="dither-frame__media"
+              src="../assets/media/harvest-gif-1.webp"
+              alt="Harvest Survivor — arena 2D pixel art"
+            >
+            <span class="dither-frame__matrix" aria-hidden="true"></span>
+            <span class="dither-frame__glow" aria-hidden="true"></span>
+          </div>
+          <div class="case-media-bar">
+            <span data-i18n="case.cleanNote">Capturas mostradas en color original para evaluar lectura visual y ambientación.</span>
+            <button class="filter-toggle" type="button" data-toggle-dither="harvest-hero-frame" aria-pressed="false" data-i18n="case.toggleDither">
+              Previsualizar filtro 1-bit
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container case-two-col">
+        <h2 class="case-section__title" data-i18n="harvest.premiseTitle">Premisa del proyecto</h2>
+        <p class="prose" data-i18n="harvest.premiseP1">
+          El jugador controla a un granjero que debe resistir oleadas crecientes de plantas mutantes. Al desarrollarse en un entorno de vista cenital o abierta en 2D, cada decisión de movimiento y posicionamiento determina si el jugador queda acorralado o logra limpiar la pantalla.
+        </p>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container case-two-col">
+        <h2 class="case-section__title" data-i18n="harvest.levelTitle">Diseño de nivel y lectura espacial</h2>
+        <div>
+          <ul class="case-list">
+            <li data-i18n-html="harvest.level1">
+              <strong>Rutas de kiteo y zonas de riesgo:</strong> Diseñé la distribución de obstáculos del campo para crear bucles de desplazamiento naturales que obligan a decidir entre atajos estrechos o rodeos seguros.
+            </li>
+            <li data-i18n-html="harvest.level2">
+              <strong>Claridad en medio del caos:</strong> En un survivor por oleadas, el piso y los bordes deben contrastar rápidamente con enemigos y proyectiles para no perder lectura cuando crece el número de entidades.
+            </li>
+            <li data-i18n-html="harvest.level3">
+              <strong>Ritmo por oleadas:</strong> Escalonar puntos de aparición alrededor del mapa evita que el jugador permanezca estático en una esquina y fomenta el movimiento continuo.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <h2 class="case-section__title" style="margin-bottom: 1.5rem;" data-i18n="harvest.diagramTitle">Esquema de circulación en arena</h2>
+
+        <figure class="diagram-card">
+          <svg class="diagram-card__svg" viewBox="0 0 920 260" role="img" aria-label="Esquema de circulación de arena 2D">
+            <rect width="920" height="260" fill="#060606"/>
+            <!-- Arena border -->
+            <rect x="80" y="28" width="760" height="204" fill="none" stroke="#474642" stroke-width="1.5"/>
+            <!-- Obstacles -->
+            <rect x="275" y="75" width="75" height="45" fill="#171716" stroke="#a1a09a" stroke-width="1.5"/>
+            <rect x="570" y="140" width="75" height="45" fill="#171716" stroke="#a1a09a" stroke-width="1.5"/>
+            <!-- Kiting loop -->
+            <ellipse cx="460" cy="130" rx="225" ry="72" fill="none" stroke="#f2f1ec" stroke-width="2" stroke-dasharray="7 6"/>
+            <!-- Farmer center -->
+            <circle cx="460" cy="130" r="10" fill="#f2f1ec"/>
+            <!-- Perimeter wave spawn indicators -->
+            <circle cx="115" cy="58" r="5" fill="#a1a09a"/>
+            <circle cx="805" cy="58" r="5" fill="#a1a09a"/>
+            <circle cx="115" cy="202" r="5" fill="#a1a09a"/>
+            <circle cx="805" cy="202" r="5" fill="#a1a09a"/>
+            <text x="130" y="63" fill="#a1a09a" font-family="Instrument Sans, sans-serif" font-size="12" data-i18n="harvest.diagSpawn">Oleada perimetral</text>
+            <text x="415" y="158" fill="#f2f1ec" font-family="Instrument Sans, sans-serif" font-size="12" data-i18n="harvest.diagPlayer">Zona de kiteo</text>
+            <text x="273" y="66" fill="#a1a09a" font-family="Instrument Sans, sans-serif" font-size="12" data-i18n="harvest.diagCover">Cobertura / Obstáculo</text>
+          </svg>
+          <figcaption class="diagram-card__caption" data-i18n="harvest.diagramCaption">
+            Flujo diseñado para fomentar bucles de escape alrededor de coberturas del terreno frente a múltiples puntos de aparición.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container case-two-col">
+        <h2 class="case-section__title" data-i18n="harvest.soundTitle">Diseño sonoro y game feel</h2>
+        <p class="prose" data-i18n="harvest.soundP1">
+          Además del diseño de nivel, asumí el diseño sonoro del proyecto. En juegos de oleadas el audio cumple un rol informativo crítico: distinguir impactos, advertencias de aparición de enemigos y ritmo de ataque permite al jugador reaccionar sin apartar la vista de su personaje.
+        </p>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="container">
+        <h2 class="case-section__title" style="margin-bottom: 1.75rem;" data-i18n="harvest.galleryTitle">GIFs y capturas</h2>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item--wide">
+            <div class="dither-frame is-clean">
+              <img class="dither-frame__media" loading="lazy" src="../assets/media/harvest-gif-2.webp" alt="Harvest Survivor — combate por oleadas">
+            </div>
+            <figcaption class="gallery-item__caption" data-i18n="harvest.shot1Caption">
+              Combate en arena contra oleadas crecientes de plantas mutantes.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <div class="dither-frame is-clean">
+              <img class="dither-frame__media" loading="lazy" src="../assets/media/harvest-gif-3.webp" alt="Harvest Survivor — rutas de kiteo y respuesta sonora">
+            </div>
+            <figcaption class="gallery-item__caption" data-i18n="harvest.shot2Caption">
+              Control de rutas de kiteo y respuesta sonora durante oleadas intensas.
+            </figcaption>
+          </figure>
+
+          <figure>
+            <div class="dither-frame is-clean">
+              <img class="dither-frame__media" loading="lazy" src="../assets/media/harvest-gif-4.webp" alt="Harvest Survivor — lectura espacial en combate">
+            </div>
+            <figcaption class="gallery-item__caption" data-i18n="harvest.shot3Caption">
+              Lectura espacial de proyectiles, obstáculos y enemigos en pantalla.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-next">
+      <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+        <div>
+          <p style="font-size:0.8125rem; color:var(--ink-muted);" data-i18n="harvest.nextLabel">Siguiente proyecto</p>
+          <a class="case-section__title text-link" href="midday-crisis.html" data-i18n="harvest.nextTitle">Midday Crisis</a>
+        </div>
+        <a class="text-link" href="../index.html#proyectos" data-i18n="nav.backHome">Volver a proyectos</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="margin-top:0; border-top:0; padding-top:0;">
+      <span>Pato</span>
+      <span data-i18n="footer.note">© 2026 Patricio Jiménez Alarcón</span>
+    </div>
+  </footer>
+
+  <script src="../js/i18n.js"></script>
+  <script src="../js/dither-waves.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
