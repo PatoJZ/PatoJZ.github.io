@@ -102,15 +102,6 @@
   function setupDitherFrames() {
     var frames = document.querySelectorAll(".dither-frame");
     frames.forEach(function (frame) {
-      frame.addEventListener("pointermove", function (e) {
-        var rect = frame.getBoundingClientRect();
-        if (!rect.width || !rect.height) return;
-        var x = ((e.clientX - rect.left) / rect.width) * 100;
-        var y = ((e.clientY - rect.top) / rect.height) * 100;
-        frame.style.setProperty("--mx", x.toFixed(1) + "%");
-        frame.style.setProperty("--my", y.toFixed(1) + "%");
-      });
-
       // Allow touch users to toggle color reveal without interfering with navigation links
       if (!frame.closest("a") && !frame.classList.contains("is-clean")) {
         frame.addEventListener("click", function () {

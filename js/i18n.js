@@ -44,14 +44,16 @@ window.I18N = {
     "meta.year": "Año",
     "meta.team": "Equipo",
     "meta.context": "Contexto",
+    "meta.sample": "Muestra",
     "meta.genre": "Género",
 
     "evidencia.title": "Evidencia 0",
     "evidencia.cardRole": "Diseño de niveles, pacing y ambientación",
     "evidencia.cardTeam": "Solo dev",
+    "evidencia.sampleVal": "N = 23 personas",
     "evidencia.cardContext": "Proyecto de tesis · Diseño sonoro 3D",
     "evidencia.cardSummary":
-      "Terror en primera persona creado como complemento práctico de una tesis sobre el impacto del diseño sonoro 3D en videojuegos. Recorres una casa buscando casetes que alteran la atmósfera del espacio mientras reconstruyen la historia.",
+      "Terror en primera persona creado como complemento práctico de mi tesis sobre el impacto del diseño sonoro 3D en videojuegos (evaluado con N = 23 personas). Recorres una casa buscando casetes que alteran la atmósfera del espacio mientras reconstruyen la historia.",
     "evidencia.ctaCase": "Leer caso de estudio",
     "evidencia.ctaPlay": "Jugar en itch.io",
 
@@ -104,7 +106,7 @@ window.I18N = {
     "evidencia.premiseP1":
       "En Evidencia 0 asumes el rol de un investigador en primera persona que recorre una casa en busca de distintos casetes. Cada cinta encontrada no solo aporta fragmentos de lo ocurrido, sino que transforma de manera tangible la ambientación sonora y espacial de la vivienda.",
     "evidencia.premiseP2":
-      "El juego nació como complemento experimental de mi investigación de título sobre el impacto del diseño sonoro 3D en videojuegos: comprobar cómo la direccionalidad del audio, la reverberación y el silencio guían la atención del jugador y construyen tensión antes de mostrar amenaza visual alguna.",
+      "El juego nació como complemento experimental de mi investigación de título sobre el impacto del diseño sonoro 3D en videojuegos, evaluada con una muestra de N = 23 personas para comprobar cómo la direccionalidad del audio, la reverberación y el silencio guían la atención del jugador y construyen tensión antes de mostrar amenaza visual alguna.",
 
     "evidencia.levelTitle": "Recorrido y pacing de los sustos",
     "evidencia.level1":
@@ -151,13 +153,6 @@ window.I18N = {
     "harvest.level3":
       "<strong>Ritmo por oleadas:</strong> Escalonar puntos de aparición alrededor del mapa evita que el jugador permanezca estático en una esquina y fomenta el movimiento continuo.",
 
-    "harvest.diagramTitle": "Esquema de circulación en arena",
-    "harvest.diagSpawn": "Oleada perimetral",
-    "harvest.diagPlayer": "Zona de kiteo",
-    "harvest.diagCover": "Cobertura / Obstáculo",
-    "harvest.diagramCaption":
-      "Flujo diseñado para fomentar bucles de escape alrededor de coberturas del terreno frente a múltiples puntos de aparición.",
-
     "harvest.soundTitle": "Diseño sonoro y game feel",
     "harvest.soundP1":
       "Además del diseño de nivel, asumí el diseño sonoro del proyecto. En juegos de oleadas el audio cumple un rol informativo crítico: distinguir impactos, advertencias de aparición de enemigos y ritmo de ataque permite al jugador reaccionar sin apartar la vista de su personaje.",
@@ -182,14 +177,6 @@ window.I18N = {
       "<strong>Construcción de la historia:</strong> Redacté la línea argumental y el contexto de cada salto temporal para dar un propósito claro a la búsqueda de cada tesoro.",
     "midday.role2":
       "<strong>Diseño de niveles por época:</strong> Estructuré los recorridos, obstáculos y objetivos de las fases adaptando el tono visual y las situaciones de juego a cada periodo histórico.",
-
-    "midday.diagramTitle": "Hilo conductor entre épocas",
-    "midday.diagEra1": "Época 1",
-    "midday.diagEra2": "Época 2",
-    "midday.diagEra3": "Época 3",
-    "midday.diagThread": "Hilo conductor: motivación del personaje + continuidad de diseño",
-    "midday.diagramCaption":
-      "Aprendizaje clave de estructura: conectar cada escenario histórico bajo una misma regla narrativa y mecánica evita que el juego se perciba fragmentado.",
 
     "midday.learningTitle": "Qué aprendí",
     "midday.learningQuote":
@@ -233,14 +220,16 @@ window.I18N = {
     "meta.year": "Year",
     "meta.team": "Team",
     "meta.context": "Context",
+    "meta.sample": "Sample",
     "meta.genre": "Genre",
 
     "evidencia.title": "Evidencia 0",
     "evidencia.cardRole": "Level design, pacing & atmosphere",
     "evidencia.cardTeam": "Solo dev",
+    "evidencia.sampleVal": "N = 23 participants",
     "evidencia.cardContext": "Thesis project · 3D sound design",
     "evidencia.cardSummary":
-      "First-person horror created as the practical companion to my degree thesis on the impact of 3D sound design in video games. You explore a house searching for cassettes that alter its atmosphere while piecing together a story.",
+      "First-person horror created as the practical companion to my degree thesis on the impact of 3D sound design in video games (evaluated with N = 23 participants). You explore a house searching for cassettes that alter its atmosphere while piecing together a story.",
     "evidencia.ctaCase": "Read case study",
     "evidencia.ctaPlay": "Play on itch.io",
 
@@ -292,7 +281,7 @@ window.I18N = {
     "evidencia.premiseP1":
       "In Evidencia 0, you play as a first-person investigator navigating a house in search of audio cassettes. Each tape reveals fragments of what happened while tangibly shifting the home's sonic and atmospheric state.",
     "evidencia.premiseP2":
-      "The project served as the practical companion to my degree thesis on the impact of 3D sound design in video games—testing how audio directionality, room reverberation, and silence steer player attention and build dread before any visual threat appears.",
+      "The project served as the practical companion to my degree thesis on the impact of 3D sound design in video games, evaluated with a sample of N = 23 participants to test how audio directionality, room reverberation, and silence steer player attention and build dread before any visual threat appears.",
 
     "evidencia.levelTitle": "Routing & scare pacing",
     "evidencia.level1":
@@ -339,13 +328,6 @@ window.I18N = {
     "harvest.level3":
       "<strong>Spawn-driven pacing:</strong> Staggering enemy entry points around the perimeter prevents static corner-camping and keeps the player rotating.",
 
-    "harvest.diagramTitle": "Arena circulation schematic",
-    "harvest.diagSpawn": "Perimeter wave",
-    "harvest.diagPlayer": "Kiting loop",
-    "harvest.diagCover": "Terrain cover",
-    "harvest.diagramCaption":
-      "Movement flow designed around terrain cover loops against multi-angle perimeter wave spawns.",
-
     "harvest.soundTitle": "Sound design as gameplay feedback",
     "harvest.soundP1":
       "Alongside level layout, I handled sound design. In wave survivors, audio carries critical state information: crisp hit confirmation, spawn warnings, and attack cadence cues let players react without taking their eyes off their character.",
@@ -370,14 +352,6 @@ window.I18N = {
       "<strong>Story & era framing:</strong> Wrote the narrative arc and setup for each time jump so every relic hunt carried clear motivation.",
     "midday.role2":
       "<strong>Era-based level layout:</strong> Built stage layouts, hazards, and objectives tailored to the look and feel of each historical setting.",
-
-    "midday.diagramTitle": "Cohesive thread across eras",
-    "midday.diagEra1": "Era 1",
-    "midday.diagEra2": "Era 2",
-    "midday.diagEra3": "Era 3",
-    "midday.diagThread": "Narrative & design thread: character motivation + gameplay continuity",
-    "midday.diagramCaption":
-      "Core structural takeaway: binding distinct historical stages with one shared narrative and design thread stops levels from feeling disconnected.",
 
     "midday.learningTitle": "What I learned",
     "midday.learningQuote":

@@ -473,20 +473,6 @@ main,
   transition: opacity 380ms var(--ease-out);
 }
 
-/* Soft volumetric edge sheen on reveal */
-.dither-frame__glow {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  opacity: 0;
-  background: radial-gradient(
-    280px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(242, 241, 236, 0.16),
-    transparent 70%
-  );
-  transition: opacity 320ms var(--ease-out);
-}
-
 .dither-frame__badge {
   position: absolute;
   right: 0.75rem;
@@ -502,15 +488,12 @@ main,
   transition: opacity 260ms var(--ease-out);
 }
 
-/* Reveal full color + illumination on hover, keyboard focus, or touch tap */
+/* Reveal full color on hover, keyboard focus, or touch tap */
 .project-card:hover .dither-frame,
 .project-card:focus-within .dither-frame,
 .dither-frame:hover,
 .dither-frame.is-revealed {
   border-color: var(--ink-primary);
-  box-shadow:
-    0 0 34px var(--glow-soft),
-    inset 0 0 18px rgba(242, 241, 236, 0.08);
 }
 
 .project-card:hover .dither-frame__media,
@@ -526,13 +509,6 @@ main,
 .dither-frame:hover .dither-frame__matrix,
 .dither-frame.is-revealed .dither-frame__matrix {
   opacity: 0;
-}
-
-.project-card:hover .dither-frame__glow,
-.project-card:focus-within .dither-frame__glow,
-.dither-frame:hover .dither-frame__glow,
-.dither-frame.is-revealed .dither-frame__glow {
-  opacity: 1;
 }
 
 .project-card:hover .dither-frame__badge,
